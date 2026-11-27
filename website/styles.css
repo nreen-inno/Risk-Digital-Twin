@@ -114,8 +114,9 @@ p { margin: 0; }
 }
 .shot-frame img {
   width: 100%;
-  height: auto;
-  margin-top: -36px;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
 }
 .hero-shot figcaption { margin-top: 0.75rem; color: #b7d5cf; font-size: 0.85rem; }
 
